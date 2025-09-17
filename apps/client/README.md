@@ -1,0 +1,1 @@
+# Client\nSingle-file app, hosted on IPFS.

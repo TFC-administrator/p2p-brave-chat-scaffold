@@ -1,0 +1,19 @@
+name: Pin to IPFS
+on:
+  workflow_dispatch:
+    inputs:
+      dist_artifact: { description: 'Artifact name', default: 'client-dist' }
+jobs:
+  pin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: ${{ github.event.inputs.dist_artifact }} }
+      - name: Pin via web3.storage (example)
+        run: |
+          npm i -g @web3-storage/w3cli
+          w3 token "$WEB3_STORAGE_TOKEN"
+          CID=$(w3 put --no-wrap ./index.html)
+          echo "CID=$CID" >> $GITHUB_OUTPUT
+        env:
+          WEB3_STORAGE_TOKEN: ${{ secrets.WEB3_STORAGE_TOKEN }}

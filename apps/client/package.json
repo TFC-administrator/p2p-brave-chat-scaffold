@@ -1,0 +1,11 @@
+{
+  "name": "@p2p/client",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp public/index.html dist/index.html",
+    "start": "static-server public -p 8080"
+  },
+  "devDependencies": {
+    "static-server": "^2.2.1"
+  }
+}

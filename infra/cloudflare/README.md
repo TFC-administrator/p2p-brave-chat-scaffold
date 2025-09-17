@@ -1,0 +1,1 @@
+# Cloudflare Worker\nWrangler config and deploy notes.

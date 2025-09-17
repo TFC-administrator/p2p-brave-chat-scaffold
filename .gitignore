@@ -1,0 +1,6 @@
+node_modules
+apps/client/dist
+.wrangler
+.dev.vars
+.env
+.DS_Store

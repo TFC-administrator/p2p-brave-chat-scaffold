@@ -1,0 +1,1 @@
+# IPFS Pinning\nUse web3.storage/nft.storage or your own node.

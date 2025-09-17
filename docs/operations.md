@@ -1,0 +1,1 @@
+# Operations\n\n- Update IPFS CID and .brave content hash\n- Rotate tokens\n- Re-deploy worker.

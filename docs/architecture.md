@@ -1,0 +1,1 @@
+# Architecture\n\nWebRTC P2P + Cloudflare Worker signaling + IPFS-hosted client.

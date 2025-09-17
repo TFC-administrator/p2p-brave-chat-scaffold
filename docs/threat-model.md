@@ -1,0 +1,1 @@
+# Threat model\n\n- No server storage\n- Ephemeral signaling (in-memory)\n- Optional E2EE via insertable streams.

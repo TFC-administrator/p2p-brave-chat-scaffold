@@ -1,0 +1,1 @@
+# Signal Worker\nDurable Object for ephemeral signaling.
